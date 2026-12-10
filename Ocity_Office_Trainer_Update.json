@@ -2,4 +2,7 @@
   "version" : "1.1.0",
   "url" : "https://github.com/OcitySoftwares/Office_Trainer/releases/download/1.1.0/OCITY.TRAINER.exe",
   "notes" : "🚀 What's New in v1.1.0:\n• Smoother & faster user experience with instant popups\n• Added new features, live animations, and practical question progress tracking\n• Improved UI layout and visual polish across screens\n• Fixed major bugs and eliminated UI glitches for better stability"
+  "ocity_dashboard_version" : "1.0",
+  "ocity_dashboard_url" : "",
+  "ocity_dashboard_notes" : ""
 }

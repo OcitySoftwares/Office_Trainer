@@ -1,5 +1,5 @@
 {
-  "version" : "1.2.0",
+  "version" : "1.2.1",
   "url" : "https://github.com/OcitySoftwares/Office_Trainer/releases/download/v1.2.1/OCITY.TRAINER.exe",
   "notes" : " - Added Marathi, English and Hindi language options so students can work in their preferred language - Added an option to display each client's Center Logo - Added latest exam event objective questions for student practice - Made minor UI design improvements for a cleaner look - Fixed minor bugs and improved overall stability ",
   "ocity_dashboard_version" : "2.0",
